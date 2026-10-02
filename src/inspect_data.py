@@ -4,7 +4,7 @@ import pandas as pd
 
 # 1. LOAD DATASETS
 
-cpi_path = ""
+cpi_path = "Datasets/Consumer Price Index for All Income Households by Commodity Group (2018=100)- January 2018 - August 2026.csv"
 
 wage_path = (
     "Datasets/Minimum_Wage_by_Region_2000-April_2022.xlsx"
