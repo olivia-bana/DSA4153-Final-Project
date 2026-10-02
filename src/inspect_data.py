@@ -7,7 +7,7 @@ import pandas as pd
 cpi_path = ""
 
 wage_path = (
-    "v"
+    "Datasets/Minimum_Wage_by_Region_2000-April_2022.xlsx"
 )
 
 # Load CPI
