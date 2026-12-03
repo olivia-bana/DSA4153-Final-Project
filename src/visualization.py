@@ -4,8 +4,6 @@ Primary Programmer: Keanna Lois Polvoriza
 Reviewer: Princess Kassy Mercado
 
 
-Creates the project's charts with Matplotlib and saves them as PNG files.
-
 
 Figure 1  Wage growth vs CPI growth by region          (Q1)
 Figure 2  Real wage change by region                   (Q2)
