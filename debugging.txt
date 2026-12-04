@@ -1,0 +1,4 @@
+Debugging Example
+
+1. We encountered an issue while loading the CPI dataset. It only returned one column instead of 119 columns. We checked the CSV file and found an extra row above the headers. 
+We used skiprows=1 in validation.py to fix the issue. After running the program again, the dataset loaded correctly and passed the validation checks.
