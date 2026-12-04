@@ -54,3 +54,22 @@ Verification:
 - Cross-checked all plotted percentages, indexed values, and regional rankings against the cleaned summary tables.
 - Visually inspected all four exported PNG figures for readability, accurate labels, and clean layouts.
 - Successfully executed generate_all_figures() end-to-end and verified output file paths.
+
+Name: Rianne Rose Mendoza
+Role: Data Acquisition and Integration
+ 
+Files:
+- src/acquisition.py
+- src/integration.py
+ 
+Contributions:
+- Wrote the acquisition module that loads the raw CPI and Minimum Wage datasets from the project root, with a backup-file error message.
+- Kept the CPI as text and the wage headers raw so Validation and Cleaning can audit them, and read all wage sectors.
+- Wrote the integration module that merges wage and CPI on region_code and period.
+- Added input, duplicate-key, and row-count checks.
+- Computed the real minimum wage (nominal wage / CPI x 100).
+ 
+Verification:
+- Wage file loaded as 69 x 269 and CPI as 42,480 x 119, matching Check-in 1.
+- Integration produced 2,652 merged rows with 0 unmatched and no missing values.
+- Executed all 21 automated tests successfully.
