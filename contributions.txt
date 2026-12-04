@@ -77,3 +77,23 @@ Verification:
 - Wage file loaded as 69 x 269 and CPI as 42,480 x 119, matching Check-in 1.
 - Integration produced 2,652 merged rows with 0 unmatched and no missing values.
 - Executed all 21 automated tests successfully.
+
+Name: Princess Kassy Mercado
+Role: Data Cleaning and Testing
+
+Files:
+- src/cleaning.py
+- src/test_pipeline.py
+
+Contributions:
+- Wrote clean_cpi_data and clean_wage_data in cleaning.py. They filter the 17 regions and the "All Items" CPI, parse the three wage sector blocks, and standardize region names.
+- Converted ".." markers and non-numeric wages to missing values, and reshaped both datasets to long format.
+- Flagged every filled or missing value, filling CPI gaps of two months or fewer by interpolation and leaving longer gaps and all wage gaps missing.
+- Wrote 22 automated tests on synthetic data covering cleaning, integration, analysis, charts, and the full pipeline.
+- Found, fixed, and documented two defects: partial interpolation of a three-month gap, and a zero wage that survived because the check ran after the forward-fill. A regression test now guards the second one.
+- Prepared and recorded the cleaning and testing slides.
+
+Verification:
+- Ran the pipeline on the real files and got 884 CPI rows (17 regions × 52 months) and 2,652 wage rows (3 sectors).
+- Found no missing, invalid, or non-positive values in the target data.
+- Executed all 21 automated tests successfully.
