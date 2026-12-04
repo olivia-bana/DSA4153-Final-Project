@@ -17,3 +17,12 @@ What I checked myself:
 - I ran main.py and checked the generated tables and figures.
 - I ran the unit tests and confirmed all 21 passed.
 - I checked in the raw wage Excel file that plantation and non-plantation agricultural wages are identical in the regions I looked at (NCR, CAR, Region II) and differ in Regions I, III and IV-A.
+
+Name: Keanna Lois L. Polvoriza
+AI tool used: Claude AI
+Assistance
+- Debugging Git version-control workflows.
+- Reviewing and refining Matplotlib visualization layouts, labels, and edge-case handling.
+What I checked myself:
+- Cross-checked all plotted percentages, indexed time-series values, and regional rankings directly against the project's cleaned summary tables to ensure numerical accuracy.
+inspected every exported figure for overlapping labels, accurate titles, and readable legends, and ran generate_all_figures() locally to verify end-to-end execution and file paths before merging.
