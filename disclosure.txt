@@ -17,6 +17,7 @@ What I checked myself:
 - I ran main.py and checked the generated tables and figures.
 - I ran the unit tests and confirmed all 21 passed.
 - I checked in the raw wage Excel file that plantation and non-plantation agricultural wages are identical in the regions I looked at (NCR, CAR, Region II) and differ in Regions I, III and IV-A.
+- I ran analysis.ipynb from top to bottom, checked that its outputs match the tables from main.py, and exported it to analysis.html.
 
 Name: Keanna Lois L. Polvoriza
 AI tool used: Claude AI
