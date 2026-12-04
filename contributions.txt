@@ -36,3 +36,21 @@ Contributions:
 Verification:
 - Ran the full pipeline: 2,652 integrated records, all four NumPy checks passed.
 - Executed all 21 automated tests successfully.
+
+Name: Keanna Lois Polvoriza
+Role: Data Visualization
+
+Files:
+- src/visualization.py
+- Outputs/figures/ (fig1_wage_vs_cpi.png to fig4_sector_comparison.png)
+
+Contributions:
+- Designed and implemented the data visualization module (src/visualization.py).
+- Built regional and sectoral charts comparing nominal wage growth, CPI inflation, and real wage changes.
+- Highlighted NCR trends and applied color-coding for purchasing power gains and losses.
+- Added formatting refinements and edge-case handling for axis labels and baselines.
+
+Verification:
+- Cross-checked all plotted percentages, indexed values, and regional rankings against the cleaned summary tables.
+- Visually inspected all four exported PNG figures for readability, accurate labels, and clean layouts.
+- Successfully executed generate_all_figures() end-to-end and verified output file paths.
