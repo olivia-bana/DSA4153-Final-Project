@@ -37,3 +37,15 @@ Assistance:
 What I checked myself:
 - [I ran main.py and checked the wage file loaded as 69 x 269, the CPI file as 42,480 x 119, and 2,652 merged rows with 0 unmatched.]
 - [I ran the unit tests and confirmed all 21 passed.]
+
+Name: Princess Kassy Mercado
+AI Tool Used: Claude AI
+Assistance:
+- Helped draft and debug parts of clean_cpi_data and clean_wage_data in cleaning.py.
+- Helped explain why interpolate(limit=2) filled only part of a three-month gap, and why the zero-wage check had to run before the forward-fill.
+- Helped with the structure of the 21 synthetic-data tests in test_pipeline.py. 
+- Helped prepare content for the cleaning and testing slides.
+What I checked myself:
+- I ran the pipeline on the real files and checked that it produced 884 CPI rows and 2,652 wage rows, with no missing values in the target data.
+- I ran the unit tests and confirmed all 21 passed.
+- I reviewed the code and can explain each function and design decision, including why gaps are flagged, not hidden.
