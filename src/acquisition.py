@@ -10,11 +10,11 @@ Minimum Wage datasets for the DSA4153 Final Project.
 from pathlib import Path
 import pandas as pd
 
-# Project root is one level above src/, so this works on any teammate's machine
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RAW_DATA_DIR = PROJECT_ROOT / "Datasets"
 
-# The CPI file name in the repo is very long, so we match it by its beginning.
+# The CPI file 
 CPI_PATTERN = "Consumer Price Index*"
 WAGE_FILENAME = "Minimum_Wage_by_Region_2000-April_2022.xlsx"
 
