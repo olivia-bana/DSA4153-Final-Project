@@ -26,3 +26,13 @@ Assistance
 What I checked myself:
 - Cross-checked all plotted percentages, indexed time-series values, and regional rankings directly against the project's cleaned summary tables to ensure numerical accuracy.
 inspected every exported figure for overlapping labels, accurate titles, and readable legends, and ran generate_all_figures() locally to verify end-to-end execution and file paths before merging.
+
+Name: Rianne Rose Mendoza
+AI Tool Used: Claude AI
+Assistance:
+- Explained the pandas options in my loading and merging code (dtype=str, header=None, sheet_name=None, how="left", validate="many_to_one") and why they fit our datasets.
+- Looked over my acquisition.py and integration.py and checked that the logic matched our design.
+- Helped with debugging by explaining the CPI header warning (Validation reloaded the file with skiprows=1) and the "wage_rows_without_cpi: 3" warning, which comes from a unit test that removes a CPI row on purpose.
+What I checked myself:
+- [I ran main.py and checked the wage file loaded as 69 x 269, the CPI file as 42,480 x 119, and 2,652 merged rows with 0 unmatched.]
+- [I ran the unit tests and confirmed all 21 passed.]
