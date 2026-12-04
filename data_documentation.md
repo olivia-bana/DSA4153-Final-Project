@@ -8,7 +8,8 @@
 - **File Format:** CSV
 - **Original Coverage:** January 2018 to August 2026
 - **Usage Conditions:** Publicly accessible through PSA OpenSTAT, with proper attribution to the Philippine Statistics Authority.
-
+- **Date First Accessed:** October 2, 2026
+ 
 ### Relevant Variables
 
 | Variable | Description |
@@ -29,6 +30,7 @@ The study uses the All-Items CPI values for the 17 Philippine regions.
 - **File Format:** XLSX
 - **Original Coverage:** 2000 to April 2022
 - **Usage Conditions:** Publicly accessible through the Freedom of Information (FOI) portal under Executive Order No. 2, s. 2016, with proper attribution to DOLE-NWPC and the FOI request.
+- **Date First Accessed:** October 2, 2026
 
 ### Relevant Variables
 
