@@ -19,6 +19,12 @@ The application integrates regional minimum wage and Consumer Price Index (CPI) 
 - Analyze differences among minimum wage sectors.
 - Develop a modular, tested, and reproducible data analysis pipeline.
 
+## Research Questions
+
+1. How did the percentage changes in regional minimum wage rates compare with changes in regional Consumer Price Index (CPI) between 2018 and April 2022?
+2. How did inflation-adjusted minimum wage rates change across Philippine regions from 2018 to April 2022?
+3. How did changes in inflation-adjusted minimum wage rates differ between the National Capital Region (NCR) and selected Philippine regions during the study period?
+
 ## Datasets
 
 The project uses two datasets:
@@ -78,18 +84,19 @@ This adjusts nominal wages for changes in price levels using 2018 as the CPI bas
 
 ## Installation
 
+### Environment Requirements
+
+- Python 3.11.13 (tested version)
+- Pandas 3.1.1
+- NumPy 2.4.6
+- Matplotlib 3.11.2
+- Openpyxl 3.1.5
+
 Open a terminal in the project directory and run:
 
 ```bash
 pip install -r requirements.txt
 ```
-
-The application uses the following external libraries:
-
-- Pandas
-- NumPy
-- Matplotlib
-- Openpyxl
 
 ## How to Run
 
