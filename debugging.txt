@@ -2,3 +2,5 @@ Debugging Example
 
 1. We encountered an issue while loading the CPI dataset. It only returned one column instead of 119 columns. We checked the CSV file and found an extra row above the headers. 
 We used skiprows=1 in validation.py to fix the issue. After running the program again, the dataset loaded correctly and passed the validation checks.
+
+2. When we ran the unit tests, the output showed "[INTEGRATION WARNING] 3 wage rows had no matching CPI row" with cpi_rows: 883, even though the real run in main.py showed 0 unmatched rows. [We checked which test printed it and found it came from test_missing_cpi_gives_nan_real_wage, which removes a CPI row on purpose. It checks that integration reports the unmatched rows and gives NaN for real_wage instead of crashing.] The test passed, and the real run still shows 884 CPI rows, 0 unmatched rows, and 2,652 usable rows. No change to integration.py was needed.
