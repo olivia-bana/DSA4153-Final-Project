@@ -1,0 +1,9 @@
+Name: Olivia Patricia Jovita D. Baña
+AI Tool Used: Claude AI
+Assistance:
+- Used to double check my code and test results, assist with debugging, and check the grammar and wording of the documentation files.
+What was checked myself:
+- I checked the validation results for both datasets.
+- I ran main.py and checked the generated outputs.
+- I ran the unit tests and confirmed that all 21 tests passed.
+- I reviewed the documentation before committing it to GitHub.
