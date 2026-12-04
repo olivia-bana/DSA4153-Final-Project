@@ -70,7 +70,7 @@ def load_cpi_data(filename: str | None = None) -> pd.DataFrame:
 def load_wage_data(filename: str = WAGE_FILENAME):
     """
     Loads the raw DOLE-NWPC Minimum Wage dataset (2000-April 2022).
-    Includes ALL sector blocks (agricultural and non-agricultural) per instructor.
+    Includes ALL sector blocks (agricultural and non-agricultural).
     Expected raw dimensions from initial inspection: ~69 rows x 269 cols.
 
     Returns a DataFrame if the file has one sheet (or is a CSV), or a dict
