@@ -18,3 +18,21 @@ Verification:
 - Verified 2,652 usable integrated records.
 - Confirmed that all analytical verification checks passed.
 - Executed all 21 automated tests successfully.
+
+
+Name: Arianne Denise A. Sumalinog
+Role: Data Analysis
+
+Files:
+- src/analysis.py
+
+Contributions:
+- Wrote the analysis module for Q1 to Q3: cumulative_changes(), annual_real_wage(), yoy_changes(), ncr_comparison(), detect_patterns().
+- Wrote verify_calculations() (NumPy checks of the real wage formula and results) and benchmark_real_wage() (NumPy vs pandas vs row-wise apply).
+- Wrote run_analysis(), which runs everything and saves the summary, annual, yoy, ncr, adjustments and benchmark tables.
+- Restored src/cleaning.py and src/integration.py on main after a revert removed them.
+- Prepared the analysis, NumPy, performance and conclusion parts of the presentation.
+
+Verification:
+- Ran the full pipeline: 2,652 integrated records, all four NumPy checks passed.
+- Executed all 21 automated tests successfully.

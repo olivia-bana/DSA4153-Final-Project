@@ -7,3 +7,13 @@ What was checked myself:
 - I ran main.py and checked the generated outputs.
 - I ran the unit tests and confirmed that all 21 tests passed.
 - I reviewed the documentation before committing it to GitHub.
+
+Name: Arianne Denise A. Sumalinog
+AI Tool Used: Claude AI
+Assistance:
+- Assist with debugging, restoring files removed by a revert, and help read terminal errors.
+- Reviewed my analysis.py and suggested improvements.
+What I checked myself:
+- I ran main.py and checked the generated tables and figures.
+- I ran the unit tests and confirmed all 21 passed.
+- I checked in the raw wage Excel file that plantation and non-plantation agricultural wages are identical in the regions I looked at (NCR, CAR, Region II) and differ in Regions I, III and IV-A.
