@@ -1,0 +1,6 @@
+Performance Note
+
+We compared three methods for computing real wages: Pandas vectorized operations, NumPy arrays, and row-wise apply. Each method ran three times. 
+NumPy was the fastest, while row-wise apply was the slowest. All three methods produced the same results.
+
+The execution times are recorded in Outputs/tables/benchmark.csv.
