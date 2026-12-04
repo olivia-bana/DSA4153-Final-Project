@@ -4,20 +4,29 @@ Role: Data Validation and Execution
 Files:
 - src/validation.py
 - main.py
+- README.md
+- requirements.txt
+- data_documented.md
+- reproduction.txt
+- test_results.txt
+- performance.txt
 
 Contributions:
-- Created validation checks for both datasets.
+- Created the validation checks for both datasets.
 - Fixed the CPI header issue and added error handling.
-- Connected all modules in main.py.
-- Added execution logs and saved the outputs.
-- Prepared the project documentation and requirements file.
-- Helped merge the modules on GitHub.
+- Created and connected all modules in main.py.
+- Added execution logs and automatic saving of outputs.
+- Prepared the README, requirements file, and supporting documentation.
+- Documented the bug fix, performance comparison, and reproduction results.
+- Ran the automated tests and saved the results.
+- Helped merge the modules and organize the files on GitHub.
 
 Verification:
-- Successfully executed the complete pipeline.
+- Ran the full pipeline successfully.
 - Verified 2,652 usable integrated records.
 - Confirmed that all analytical verification checks passed.
-- Executed all 21 automated tests successfully.
+- Ran all 21 automated tests successfully.
+- Checked that the program generated nine CSV files, four figures, and an execution log.
 
 
 Name: Arianne Denise A. Sumalinog
@@ -41,6 +50,7 @@ Verification:
 - Exported the executed notebook to HTML.
 - Executed all 21 automated tests successfully.
 
+
 Name: Keanna Lois Polvoriza
 Role: Data Visualization
 
@@ -58,6 +68,7 @@ Verification:
 - Cross-checked all plotted percentages, indexed values, and regional rankings against the cleaned summary tables.
 - Visually inspected all four exported PNG figures for readability, accurate labels, and clean layouts.
 - Successfully executed generate_all_figures() end-to-end and verified output file paths.
+
 
 Name: Rianne Rose Mendoza
 Role: Data Acquisition and Integration
@@ -78,6 +89,7 @@ Verification:
 - Integration produced 2,652 merged rows with 0 unmatched and no missing values.
 - Executed all 21 automated tests successfully.
 
+
 Name: Princess Kassy Mercado
 Role: Data Cleaning and Testing
 
@@ -97,3 +109,29 @@ Verification:
 - Ran the pipeline on the real files and got 884 CPI rows (17 regions × 52 months) and 2,652 wage rows (3 sectors).
 - Found no missing, invalid, or non-positive values in the target data.
 - Executed all 21 automated tests successfully.
+
+
+Review Records
+
+Reviewer: Olivia Patricia Jovita Baña
+Files Reviewed:
+- src/acquisition.py
+- tests/test_pipeline.py
+
+Reviewer: Princess Kassy Mercado
+Files Reviewed:
+- src/validation.py
+- src/visualization.py
+
+Reviewer: Rianne Rose Mendoza
+Files Reviewed:
+- src/cleaning.py
+- main.py
+
+Reviewer: Arianne Denise Sumalinog
+File Reviewed:
+- src/integration.py
+
+Reviewer: Keanna Lois Polvoriza
+File Reviewed:
+- src/analysis.py
