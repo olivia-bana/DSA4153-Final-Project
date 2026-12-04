@@ -1,0 +1,20 @@
+Name: Olivia Patricia Jovita D. Baña
+Role: Data Validation and Execution
+
+Files:
+- src/validation.py
+- main.py
+
+Contributions:
+- Created validation checks for both datasets.
+- Fixed the CPI header issue and added error handling.
+- Connected all modules in main.py.
+- Added execution logs and saved the outputs.
+- Prepared the project documentation and requirements file.
+- Helped merge the modules on GitHub.
+
+Verification:
+- Successfully executed the complete pipeline.
+- Verified 2,652 usable integrated records.
+- Confirmed that all analytical verification checks passed.
+- Executed all 21 automated tests successfully.
