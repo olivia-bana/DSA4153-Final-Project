@@ -1,0 +1,68 @@
+REPRODUCIBILITY RECORD
+
+Project: Paycheck vs. Inflation
+Course: DSA4153 - Programming for Data Science
+Group: 4
+
+1. ENVIRONMENT REQUIREMENTS
+
+- Python 3
+- Pandas
+- NumPy
+- Matplotlib
+- Openpyxl
+
+2. REPRODUCTION STEPS
+
+Step 1: Clone or download the GitHub repository.
+
+Step 2: Open the project directory in a Python-compatible
+development environment.
+
+Step 3: Install the required dependencies:
+        pip install -r requirements.txt
+
+Step 4: Verify that both datasets are inside the Datasets folder.
+
+Step 5: Execute the complete pipeline:
+        python main.py
+
+Step 6: Run the automated tests:
+        python -m unittest discover -s tests -v
+
+Step 7: Verify the generated outputs in the Outputs folder.
+
+3. EXPECTED RESULTS
+
+- 884 cleaned CPI records
+- 2,652 cleaned minimum wage records
+- 2,652 usable integrated records
+- All analytical verification checks passed
+- 21 automated tests passed
+- 9 CSV output tables
+- 4 PNG figures
+- 1 pipeline execution log
+
+4. PEER REPRODUCTION RECORD
+
+Participants:
+
+- Olivia Patricia Jovita Baña
+- Rianne Rose Mendoza
+- Princess Kassy Mercado
+- Keanna Lois Polvoriza
+- Arianne Denise Sumalinog
+
+Development Environment: Visual Studio Code
+Programming Language: Python
+Execution Status: Successful
+Output Consistency: Consistent across group members
+
+All group members reported successful execution of the
+application using the same datasets and project code,
+with consistent analytical outputs.
+
+5. CONCLUSION
+
+The application can be reproduced using the documented
+dependencies, datasets, and execution procedures.
