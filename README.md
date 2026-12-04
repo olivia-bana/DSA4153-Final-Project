@@ -63,6 +63,53 @@ The application follows a modular programming approach.
 | test_pipeline.py | Verifies pipeline functionality through automated tests. |
 | main.py | Coordinates and executes the complete pipeline. |
 
+## Project Structure
+
+```text
+DSA4153-Final-Project/
+├── Datasets/
+├── Outputs/
+│   ├── figures/
+│   ├── logs/
+│   └── tables/
+├── src/
+│   ├── acquisition.py
+│   ├── validation.py
+│   ├── cleaning.py
+│   ├── integration.py
+│   ├── analysis.py
+│   ├── visualization.py
+│   └── inspect_data.py
+├── tests/
+│   └── test_pipeline.py
+├── main.py
+├── analysis.ipynb
+├── analysis.html
+├── README.md
+├── requirements.txt
+├── data_documented.md
+├── reproduction.txt
+├── contributions.txt
+├── disclosure.txt
+├── test_results.txt
+├── debugging.txt
+└── performance.txt
+```
+
+## Supporting Documentation
+
+| File | Description |
+|---|---|
+| data_documented.md | Dataset sources and data documentation |
+| reproduction.txt | Environment and reproduction record |
+| contributions_collaboration_records.txt | Individual contributions and collaboration records |
+| disclosure.txt | Assistance disclosure |
+| test_results.txt | Automated test results |
+| debugging.txt | Documented bug fix |
+| performance.txt | Performance comparison |
+| analysis.ipynb | Executed analysis notebook |
+| analysis.html | Exported analysis notebook |
+
 ## Methodology
 
 The application follows six main stages:
@@ -200,3 +247,7 @@ The project uses aggregated economic data for academic purposes. The analysis do
 ## Academic Purpose
 
 This project was developed as a final requirement for DSA4153 – Programming for Data Science under the BS Data Science and Analytics program of the University of Santo Tomas.
+
+## Repository Information
+
+- Repository URL: https://github.com/olivia-bana/DSA4153-Final-Project
