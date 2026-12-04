@@ -1,0 +1,98 @@
+test_benchmark_methods_agree (test_pipeline.TestAnalysis.test_benchmark_methods_agree) ... ok
+test_group_with_no_data_is_left_out_not_crashing (test_pipeline.TestAnalysis.test_group_with_no_data_is_left_out_not_crashing) ... ok
+test_ncr_comparison_excludes_ncr_and_marks_selected (test_pipeline.TestAnalysis.test_ncr_comparison_excludes_ncr_and_marks_selected) ... ok
+test_ncr_non_agriculture_hand_calculation (test_pipeline.TestAnalysis.test_ncr_non_agriculture_hand_calculation) ... ok
+test_verification_checks_all_pass (test_pipeline.TestAnalysis.test_verification_checks_all_pass) ... ok
+test_wage_freeze_detection (test_pipeline.TestAnalysis.test_wage_freeze_detection) ... ok
+test_bad_wage_values_become_nan (test_pipeline.TestCleaning.test_bad_wage_values_become_nan) ... 1 non-positive wage values set to NaN.
+ok
+test_duplicate_region_row_is_dropped (test_pipeline.TestCleaning.test_duplicate_region_row_is_dropped) ... ok
+test_ffill_option_fills_missing_wage (test_pipeline.TestCleaning.test_ffill_option_fills_missing_wage) ... ok
+test_long_cpi_gap_is_not_filled (test_pipeline.TestCleaning.test_long_cpi_gap_is_not_filled) ... ok
+test_missing_sector_raises (test_pipeline.TestCleaning.test_missing_sector_raises) ... ok
+test_region_mapping_iv_b_is_mimaropa (test_pipeline.TestCleaning.test_region_mapping_iv_b_is_mimaropa) ... ok
+test_shapes (test_pipeline.TestCleaning.test_shapes) ... ok
+test_short_cpi_gap_is_interpolated_and_flagged (test_pipeline.TestCleaning.test_short_cpi_gap_is_interpolated_and_flagged) ... ok
+test_duplicate_cpi_keys_raise (test_pipeline.TestIntegration.test_duplicate_cpi_keys_raise) ... ok
+test_missing_columns_raise (test_pipeline.TestIntegration.test_missing_columns_raise) ... ok
+test_missing_cpi_gives_nan_real_wage (test_pipeline.TestIntegration.test_missing_cpi_gives_nan_real_wage) ... ok
+test_row_count_preserved_and_formula (test_pipeline.TestIntegration.test_row_count_preserved_and_formula) ... ok
+test_numeric_quality_counts (test_pipeline.TestValidationHelpers.test_numeric_quality_counts) ... ok
+test_figures_are_created (test_pipeline.TestVisualizationAndPipeline.test_figures_are_created) ... ok
+test_full_pipeline_on_synthetic_raw_data (test_pipeline.TestVisualizationAndPipeline.test_full_pipeline_on_synthetic_raw_data) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 3.952s
+
+OK
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 883, 'merged_rows': 2652, 'wage_rows_without_cpi': 3, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 3, 'usable_rows': 2649}
+[INTEGRATION WARNING] 3 wage rows had no matching CPI row (check region_code and period formats).
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+
+--- CREATING VISUALIZATIONS ---
+[VISUALIZATION] Saved C:\Users\olivia\AppData\Local\Temp\tmp3xcpzzlf\fig1_wage_vs_cpi.png
+[VISUALIZATION] Saved C:\Users\olivia\AppData\Local\Temp\tmp3xcpzzlf\fig2_real_wage_change.png
+[VISUALIZATION] Saved C:\Users\olivia\AppData\Local\Temp\tmp3xcpzzlf\fig3_ncr_vs_selected.png
+[VISUALIZATION] Saved C:\Users\olivia\AppData\Local\Temp\tmp3xcpzzlf\fig4_sector_comparison.png
+--- VISUALIZATIONS COMPLETE ---
+
+
+--- STARTING DATA VALIDATION ---
+
+--- CPI VALIDATION ---
+Total rows: 35
+Total columns: 62
+Required months: 52
+Raw missing values: 0
+Raw invalid values: 0
+Duplicate rows: 0
+Target regions: 17/17
+Target missing values: 0
+Target invalid values: 0
+Non-positive CPI values: 0
+[PASS] CPI structure and coverage validated.
+
+--- MINIMUM WAGE VALIDATION ---
+Total rows: 63
+Total columns: 73
+
+Sector: NON - AGRICULTURE
+Regions: 17/17
+Required months: 52/52
+Missing values: 0
+Invalid values: 0
+Non-positive wages: 0
+[PASS] NON - AGRICULTURE structure validated.
+
+Sector: AGRICULTURE (Plantation)
+Regions: 17/17
+Required months: 52/52
+Missing values: 0
+Invalid values: 0
+Non-positive wages: 0
+[PASS] AGRICULTURE (Plantation) structure validated.
+
+Sector: AGRICULTURE (Non Plantation)
+Regions: 17/17
+Required months: 52/52
+Missing values: 0
+Invalid values: 0
+Non-positive wages: 0
+[PASS] AGRICULTURE (Non Plantation) structure validated.
+
+[PASS] All three wage sectors validated.
+
+--- DATA VALIDATION COMPLETE ---
+[INTEGRATION] {'wage_rows': 2652, 'cpi_rows': 884, 'merged_rows': 2652, 'wage_rows_without_cpi': 0, 'cpi_rows_without_wage': 0, 'missing_nominal_wage': 0, 'missing_cpi': 0, 'usable_rows': 2652}
+
+--- STARTING ANALYSIS ---
+[ANALYSIS] Verification: ALL PASSED
+--- ANALYSIS COMPLETE ---
+
